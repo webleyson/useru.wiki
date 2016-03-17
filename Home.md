@@ -19,3 +19,9 @@
   - A user can only like a post once
   - A users profile page contains a link to all the posts they like
   
+- Profile page
+  - Visitors to a profile page can see what posts a user has created, but not the posts they've liked
+  - Users can subscribe to another user.
+  
+Subscriptions
+  - 

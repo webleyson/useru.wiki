@@ -15,13 +15,14 @@
 
 - Home Page
   - Random posts across all categories
-  - as user likes a post, more posts from that category appear? (maybe later)
+  - As user likes a post, more posts from that category appear? (maybe later)
   - A user can only like a post once
   - A users profile page contains a link to all the posts they like
   
 - Profile page
   - Visitors to a profile page can see what posts a user has created, but not the posts they've liked
   - Users can subscribe to another user.
-  
-Subscriptions
-  - 
+  - Visitors can see the profile owners ranking, with great emphasis placed on leaders
+
+- Feedback
+  - Users can post feedback, request features, make suggestions, etc.
